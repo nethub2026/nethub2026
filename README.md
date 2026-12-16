@@ -1,9 +1,9 @@
 <h1 align="center">Hi, I'm TOSUN 👋</h1>
 
-<h3 align="center">CEO of Tosun Inc. · C# / .NET Developer in Japan 🇯🇵</h3>
+<h3 align="center">Microsoft MVP (2012–2026) · CEO of Tosun Inc. · C# / .NET Developer in Japan 🇯🇵</h3>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Microsoft-MVP-00A4EF?style=for-the-badge&logo=microsoft&logoColor=white" alt="Microsoft MVP" />
+  <img src="https://img.shields.io/badge/Microsoft-MVP%20(2012%E2%80%932026)-00A4EF?style=for-the-badge&logo=microsoft&logoColor=white" alt="Microsoft MVP (2012-2026)" />
   <img src="https://img.shields.io/badge/CEO-Tosun%20Inc.-0A66C2?style=for-the-badge" alt="CEO, Tosun Inc." />
   <img src="https://img.shields.io/badge/Based%20in-Japan-BC002D?style=for-the-badge" alt="Based in Japan" />
   <a href="https://tosun.co.jp"><img src="https://img.shields.io/badge/Website-tosun.co.jp-2ea44f?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" /></a>
@@ -19,7 +19,7 @@
 
 ## 👨‍💻 About Me
 
-- 🏆 **Microsoft MVP** — recognized for contributions to the Microsoft developer community
+- 🏆 **Microsoft MVP (2012–2026)** — recognized for contributions to the Microsoft developer community from 2012 to 2026
 - 🏢 **CEO of Tosun Inc. (株式会社 TOSUN)**, based in Japan
 - 💻 Building **Windows desktop, voice/telephony (CTI/SIP), and business solutions** with C# and .NET
 - 🔭 Currently working on **WPF / .NET samples, Azure-powered services, and developer tooling**
