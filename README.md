@@ -1,6 +1,6 @@
 <h1 align="center">Hi, I'm TOSUN 👋</h1>
 
-<h3 align="center">Microsoft MVP · CEO of Tosun Inc. · C# / .NET Developer in Japan 🇯🇵</h3>
+<h3 align="center">CEO of Tosun Inc. · C# / .NET Developer in Japan 🇯🇵</h3>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Microsoft-MVP-00A4EF?style=for-the-badge&logo=microsoft&logoColor=white" alt="Microsoft MVP" />
