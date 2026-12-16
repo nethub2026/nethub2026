@@ -79,13 +79,13 @@
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=nethub2026&theme=tokyo-night&hide_border=true" alt="Contribution activity graph" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=nethub2026&theme=tokyonight" alt="Profile details" />
 </p>
 
-## 🏆 GitHub Trophies
-
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=nethub2026&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4&column=7" alt="GitHub trophies" />
+  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=nethub2026&theme=tokyonight" alt="Repositories per language" />
+  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=nethub2026&theme=tokyonight" alt="Most committed language" />
+  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=nethub2026&theme=tokyonight" alt="Profile stats" />
 </p>
 
 ## ⭐ Featured Projects
